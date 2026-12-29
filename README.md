@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="./assets/banner-suiza-nocturna.gif" alt="Paisaje nocturno de los Alpes suizos" width="100%">
-</p>
 
 # Jhordan Peralta · ryamunu
 
