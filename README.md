@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/banner-suiza-nocturna.gif" alt="Paisaje nocturno de los Alpes suizos" width="100%">
+</p>
+
 # Hola, soy Jhordan Peralta (ryamunu) 👋
 Desarrollador **Full Stack** enfocado en crear aplicaciones web, móviles y de escritorio. Trabajo con interfaces, API REST y soluciones que conectan datos con experiencias de uso claras.
 ## Proyectos destacados
