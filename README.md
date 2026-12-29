@@ -12,8 +12,8 @@ Desarrollador Full Stack de Lima, Perú. Creo aplicaciones web, móviles y de es
 | [Overskull Frontend](https://github.com/ryamunu/vue-laraveL) | Panel para gestionar productos y categorías. | Vue 3, TypeScript, Pinia, Vite |
 | [Overskull API](https://github.com/ryamunu/backend-laraveL) | API REST para la gestión de productos y categorías. | PHP, Laravel, MySQL, Docker |
 | [René AI](https://github.com/ryamunu/rene-interview-assistant) | Aplicación de escritorio de asistencia para entrevistas técnicas. | Electron, React, Vite |
-| [Marisquería Demo](https://github.com/ryamunu/Marisquer-a-Demo) | Sitio adaptable para un restaurante. | HTML, CSS, JavaScript |
-| Traducción no oficial de [A Date With Maya](https://github.com/kerohsene/A-Date-with-Maya) | Traducción no oficial de A Date With Maya por Jhordan Peralta Lozano Lee (ryamunu); obra original de kerohsene.
+| [Marisquería Demo](https://github.com/ryamunu/Marisquer-a-Demo) | Sitio adaptable para un restaurante. 
+| Traducción no oficial de [A Date With Maya](https://github.com/kerohsene/A-Date-with-Maya) | Traducción no oficial de A Date With Maya por Jhordan Peralta Lozano Lee (ryamunu); obra original de kerohsene.| HTML, CSS, JavaScript |
 
 
 
