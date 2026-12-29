@@ -13,9 +13,9 @@ Desarrollador Full Stack de Lima, Perú. Creo aplicaciones web, móviles y de es
 | [Overskull API](https://github.com/ryamunu/backend-laraveL) | API REST para la gestión de productos y categorías. | PHP, Laravel, MySQL, Docker |
 | [René AI](https://github.com/ryamunu/rene-interview-assistant) | Aplicación de escritorio de asistencia para entrevistas técnicas. | Electron, React, Vite |
 | [Marisquería Demo](https://github.com/ryamunu/Marisquer-a-Demo) | Sitio adaptable para un restaurante. | HTML, CSS, JavaScript |
-| Traducción no oficial de [A Date With Maya](https://github.com/kerohsene/A-Date-with-Maya) | Localización personal al español. | Localización, HTML, JavaScript |
+| Traducción no oficial de [A Date With Maya](https://github.com/kerohsene/A-Date-with-Maya) | Traducción no oficial de A Date With Maya por Jhordan Peralta Lozano Lee (ryamunu); obra original de kerohsene.
 
-La traducción de *A Date With Maya* es un proyecto de fans, no una versión oficial ni afiliada. **La obra original y sus materiales corresponden a sus titulares**; crédito del juego original: [kerohsene](https://github.com/kerohsene/A-Date-with-Maya). La traducción al español es de Jhordan Peralta Lozano Lee (`ryamunu`).
+
 
 **Overskull** junta el [frontend en Vue](https://github.com/ryamunu/vue-laraveL) con la [API en Laravel](https://github.com/ryamunu/backend-laraveL).
 
