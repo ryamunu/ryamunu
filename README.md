@@ -2,15 +2,9 @@
   <img src="./assets/banner-suiza-nocturna.gif" alt="Paisaje nocturno de los Alpes suizos" width="100%">
 </p>
 
-<h1 align="center">Jhordan Peralta · ryamu:U 🌙</h1>
+# Jhordan Peralta · ryamunu
 
-<p align="center"><em>Noches largas. Ideas raras. Código con carácter.</em></p>
-
-<p align="center">Full Stack · Web, móvil y escritorio · Lima, Perú</p>
-
-## Un poco sobre mí
-
-Me gustan las interfaces oscuras, los detalles que cuentan algo y las ideas que empiezan con un “¿y si…?”. Construyo aplicaciones web, móviles y de escritorio; quiero que resuelvan algo y se sientan propias.
+Desarrollador Full Stack de Lima, Perú. Creo aplicaciones web, móviles y de escritorio con Vue, React, Laravel y Kotlin.
 
 ## Proyectos destacados
 
@@ -24,7 +18,7 @@ Me gustan las interfaces oscuras, los detalles que cuentan algo y las ideas que 
 
 **Overskull** junta el [frontend en Vue](https://github.com/ryamunu/vue-laraveL) con la [API en Laravel](https://github.com/ryamunu/backend-laraveL).
 
-## Mi caja de herramientas
+## Tecnologías
 
 - **Web:** Vue, React, TypeScript, JavaScript, PHP y Laravel.
 - **Móvil:** Kotlin, Jetpack Compose, MVVM y Room.
@@ -32,4 +26,4 @@ Me gustan las interfaces oscuras, los detalles que cuentan algo y las ideas que 
 
 ## English
 
-I'm Jhordan, also known as **ryamu:U**. I build web, mobile, and desktop apps, with a soft spot for dark interfaces, thoughtful details, and ideas with a little character. I like turning “what if?” into something people can actually use.
+I'm Jhordan Peralta, also known as **ryamunu**. I build web, mobile, and desktop applications.
