@@ -43,7 +43,3 @@ Creo aplicaciones web, móviles y de escritorio.
 ## English
 
 I'm Jhordan Peralta, also known as **ryamunu**. I build web, mobile, and desktop applications.
-
----
-
-Banner — [Arwin Neil Baichoo / Unsplash](https://unsplash.com/photos/a-mountain-with-a-star-in-the-sky-yunM_ezxCY8), editado en escala de grises. Iconos de [Simple Icons](https://simpleicons.org/), con sus respectivas marcas y licencias.
