@@ -1,5 +1,5 @@
 
-# Jhordan Peralta ·
+# Jhordan Peralta
 
 Desarrollador Full Stack de Lima, Perú. Creo aplicaciones web, móviles y de escritorio con Vue, React, Laravel y Kotlin.
 
