@@ -31,7 +31,7 @@ Creo aplicaciones web, móviles y de escritorio.
 | Proyecto | Qué demuestra | Tecnologías |
 | --- | --- | --- |
 | [AireLima · demo](https://ryamunu.github.io/airelima/) · [código](https://github.com/ryamunu/airelima) | Panel de mediciones históricas de calidad del aire en Lima, con datos abiertos de SENAMHI. | TypeScript, Leaflet, FastAPI, SQLite |
-| [Overskull Frontend](https://github.com/ryamunu/vue-laraveL) · [API](https://github.com/ryamunu/backend-laraveL) | Plataforma para gestionar productos y categorías. | Vue 3, TypeScript, Laravel, MySQL, Docker |
+| [Overskull · demo](https://ryamunu.github.io/vue-laraveL/) · [frontend](https://github.com/ryamunu/vue-laraveL) · [API](https://github.com/ryamunu/backend-laraveL) | Plataforma para gestionar productos y categorías. | Vue 3, TypeScript, Laravel, MySQL, Docker |
 | [AttendanceManager](https://github.com/ryamunu/attendance-manager-demo) | Registro de asistencia Android con geolocalización y sincronización. | Kotlin, Jetpack Compose, MVVM, Room, Firebase |
 | [René AI](https://github.com/ryamunu/rene-interview-assistant) | Aplicación de escritorio de asistencia para entrevistas técnicas. | Electron, React, Vite |
 
