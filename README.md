@@ -2,7 +2,7 @@
   <img src="./assets/banner-suiza-nocturna.gif" alt="Montañas de los Alpes suizos de noche" width="100%">
 </p>
 
-# Jhordan Peralta · ryamunu
+# Jhordan Peralta 
 
 ```js
 const gezellig = false;
